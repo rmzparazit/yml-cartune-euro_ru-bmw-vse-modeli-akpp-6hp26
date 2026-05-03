@@ -1,0 +1,156 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-05-04 01:01">
+  <shop>
+    <name>cartune-euro.ru</name>
+    <company>cartune-euro.ru</company>
+    <url>https://cartune-euro.ru/</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="4846462336">АКПП 6HP26 для BMW</category>
+    </categories>
+    <offers>
+      <offer id="275069942124440458077979578675891051810" available="true" type="vendor.model">
+        <name>АКПП 6HP26 BMW 5 2006 E60 N62B48B 24007555928 c</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db169/</url>
+        <price>97999.00</price>
+        <oldprice>107798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4846462336</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_100.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_101.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_102.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_103.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_104.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP26 5 2006 E60 N62B48B 24007555928</model>
+        <description>Контрактная АКПП 6HP26 для BMW 5 E60 с двигателем N62B48B. Оригинальный пробег 83 416 км, подтвержденный аукционным листом из Японии. Номер производителя 24007555928.</description>
+        <sales_notes>Пробег 83 416 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>АКПП 6HP26</custom_label_3>
+        <param name="Кузов">E60</param>
+        <param name="Двигатель">N62B48B</param>
+        <param name="Год">2006</param>
+        <param name="Номер по производителю">24007555928</param>
+        <param name="Пробег">83 416 км</param>
+      </offer>
+      <offer id="231242269941111593279532794124684606751" available="true" type="vendor.model">
+        <name>АКПП 6HP26 BMW 5 2006 E60 N62B48B 24007555928</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db169/</url>
+        <price>97999.00</price>
+        <oldprice>107798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4846462336</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_100.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_101.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_102.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_103.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_104.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP26 5 2006 E60 N62B48B 24007555928</model>
+        <description>Оригинальная контрактная АКПП 6HP26 для BMW 5 Series E60. Пробег 83 416 км, аукционный лист. Двигатель N62B48B. Номер 24007555928. Доставка по РФ.</description>
+        <sales_notes>Пробег 83 416 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>АКПП 6HP26</custom_label_3>
+        <param name="Кузов">E60</param>
+        <param name="Двигатель">N62B48B</param>
+        <param name="Год">2006</param>
+        <param name="Номер по производителю">24007555928</param>
+        <param name="Пробег">83 416 км</param>
+      </offer>
+      <offer id="99851668092058134666909045404781183103" available="true" type="vendor.model">
+        <name>АКПП 6HP26 BMW 5 2006 E60 N62B48B 24007555928 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db169/</url>
+        <price>97999.00</price>
+        <oldprice>107798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4846462336</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_100.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_101.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_102.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_103.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_104.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP26 5 2006 E60 N62B48B 24007555928</model>
+        <description>Контрактная АКПП 6HP26 для BMW 5 E60. Пробег 83 416 км, аукционный лист. Двигатель N62B48B, номер 24007555928. Гарантия, доставка.</description>
+        <sales_notes>Пробег 83 416 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>АКПП 6HP26</custom_label_3>
+        <param name="Кузов">E60</param>
+        <param name="Двигатель">N62B48B</param>
+        <param name="Год">2006</param>
+        <param name="Номер по производителю">24007555928</param>
+        <param name="Пробег">83 416 км</param>
+      </offer>
+      <offer id="121482319398271648559909345470769604029" available="true" type="vendor.model">
+        <name>АКПП 6HP26 BMW 5 2006 E60 N62B48B 24007555928 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db169/</url>
+        <price>97999.00</price>
+        <oldprice>107798.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4846462336</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_100.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_101.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_102.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_103.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_104.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP26 5 2006 E60 N62B48B 24007555928</model>
+        <description>АКПП 6HP26 контрактная для BMW 5 E60. Оригинальный пробег 83 416 км, аукционный лист. Двигатель N62B48B, номер 24007555928. В наличии.</description>
+        <sales_notes>Пробег 83 416 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>Б/У</custom_label_2>
+        <custom_label_3>АКПП 6HP26</custom_label_3>
+        <param name="Кузов">E60</param>
+        <param name="Двигатель">N62B48B</param>
+        <param name="Год">2006</param>
+        <param name="Номер по производителю">24007555928</param>
+        <param name="Пробег">83 416 км</param>
+      </offer>
+    </offers>
+    <collections>
+      <collection id="4846462336">
+        <url>https://cartune-euro.ru/bmw/vse-modeli/akpp-6hp26/</url>
+        <name>АКПП 6HP26 для BMW</name>
+        <description>Автоматическая коробка передач 6HP26 для BMW</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_100.jpg</picture>
+      </collection>
+      <collection id="col_275069942124440458077979578675891051810">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db169/</url>
+        <name>АКПП 6HP26 BMW 5 2006 E60 N62B48B 24007555928 c</name>
+        <description>Контрактная АКПП 6HP26 для BMW 5 E60 с двигателем N62B48B.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_100.jpg</picture>
+      </collection>
+      <collection id="col_231242269941111593279532794124684606751">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db169/</url>
+        <name>АКПП 6HP26 BMW 5 2006 E60 N62B48B 24007555928</name>
+        <description>Оригинальная контрактная АКПП 6HP26 для BMW 5 Series E60.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_100.jpg</picture>
+      </collection>
+      <collection id="col_99851668092058134666909045404781183103">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db169/</url>
+        <name>АКПП 6HP26 BMW 5 2006 E60 N62B48B 24007555928 заказать</name>
+        <description>Контрактная АКПП 6HP26 для BMW 5 E60. Пробег 83 416 км, аукционный лист.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_100.jpg</picture>
+      </collection>
+      <collection id="col_121482319398271648559909345470769604029">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db169/</url>
+        <name>АКПП 6HP26 BMW 5 2006 E60 N62B48B 24007555928 купить</name>
+        <description>АКПП 6HP26 контрактная для BMW 5 E60.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/99/0010_99_100.jpg</picture>
+      </collection>
+    </collections>
+  </shop>
+</yml_catalog>
